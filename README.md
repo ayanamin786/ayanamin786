@@ -162,7 +162,7 @@ A learning project focused on reusable React components, hooks and frontend stat
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayanamin786&hide_border=true&background=080B16&ring=00D4FF&fire=8B5CF6&currStreakLabel=white&sideLabels=white&dates=9CA3AF" width="75%" alt="GitHub contribution streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ayanamin786&hide_border=true&background=fff&ring=black&fire=8B5CF6&currStreakLabel=black&sideLabels=fff&dates=9CA3AF" width="75%" alt="GitHub contribution streak" />
 
 <br/><br/>
 
