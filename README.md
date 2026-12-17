@@ -156,7 +156,7 @@ A learning project focused on reusable React components, hooks and frontend stat
 
 ## 📈 MY GITHUB UNIVERSE
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=080B16&title_color=00D4FF&icon_color=white&text_color=E6EDF3" width="49%" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=ayanamin786&show_icons=true&hide_border=true&bg_color=080B16&title_color=fff&icon_color=white&text_color=white" width="49%" alt="GitHub statistics" />
 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayanamin786&layout=compact&hide_border=true&bg_color=080B16&title_color=00D4FF&text_color=white" width="49%" alt="Top programming languages" />
 
