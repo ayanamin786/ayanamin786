@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,30:111B40,65:4527A0,100:00D4FF&text=AYAN%20AMIN&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=FRONTEND%20DEVELOPER%20IN%20PROGRESS&descSize=17&descAlignY=59&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050816,30:111B40,65:4527A0,100:00D4FF&text=AYAN%20AMIN&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20IN%20PROGRESS&descSize=17&descAlignY=59&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2500&pause=800&color=00D4FF&center=true&vCenter=true&width=700&lines=Crafting+Beautiful+Web+Experiences;HTML+%7C+CSS+%7C+JavaScript;React+%7C+Vite+%7C+Modern+UI;Turning+Designs+Into+Reality;Always+Learning.+Always+Building." alt="Animated developer introduction" />
 
